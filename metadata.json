@@ -1,0 +1,6 @@
+{
+  "name": "Lịch Học SV - Thời khóa biểu Android",
+  "description": "Ứng dụng thời khóa biểu sinh viên hỗ trợ tùy chỉnh giao diện, nhắc lịch học, quản lý lịch thi và xuất trọn bộ mã nguồn Android Studio (Kotlin/Java) để build file APK.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
