@@ -676,6 +676,7 @@ export const ANDROID_RES_FILES: AndroidFileEntry[] = [
     <color name="accent_emerald">#059669</color>
     <color name="accent_violet">#6D28D9</color>
     <color name="accent_amber">#D97706</color>
+    <color name="accent_rose">#DC2626</color>
     <color name="surface_light">#F8FAFC</color>
     <color name="surface_dark">#0F172A</color>
 </resources>
@@ -720,6 +721,10 @@ export const ANDROID_RES_FILES: AndroidFileEntry[] = [
     <style name="Theme.StudentTimetable.Amber" parent="Theme.Material3.DayNight.NoActionBar">
         <item name="colorPrimary">@color/accent_amber</item>
     </style>
+
+    <style name="Theme.StudentTimetable.Rose" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/accent_rose</item>
+    </style>
 </resources>
 `,
   },
@@ -752,9 +757,11 @@ jobs:
 
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
 
       - name: Build Debug APK
-        run: gradle assembleDebug
+        run: gradle assembleDebug --stacktrace
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
@@ -792,7 +799,7 @@ jobs:
     android:viewportWidth="24"
     android:viewportHeight="24">
     <path
-        android:fillColor="#2563EB"
+        android:fillColor="#FFFFFF"
         android:pathData="M12,22c1.1,0 2,-0.9 2,-2h-4c0,1.1 0.9,2 2,2zm6,-6v-5c0,-3.07 -1.64,-5.64 -4.5,-6.32V4c0,-0.83 -0.67,-1.5 -1.5,-1.5s-1.5,0.67 -1.5,1.5v0.68C7.63,5.36 6,7.92 6,11v5l-2,2v1h16v-1l-2,-2z" />
 </vector>
 `,
@@ -889,10 +896,9 @@ jobs:
 ## Cách mở và xuất file APK bằng Android Studio
 1. Giải nén thư mục dự án đã tải về.
 2. Mở **Android Studio** -> **Open** -> Chọn thư mục gốc \`StudentTimetableApp\`.
-3. Đợi Android Studio đồng bộ Gradle (JDK 17, compileSdk 35).
-4. Lưu ý: Trong **Android Studio -> Project View**, nếu chưa có icon \`ic_launcher\`, nhấn chuột phải vào \`res\` -> **New -> Image Asset** để tạo icon ứng dụng.
-5. Xuất file APK: Chọn menu **Build -> Build Bundle(s) / APK(s) -> Build APK(s)**.
-6. File APK nằm tại: \`app/build/outputs/apk/debug/app-debug.apk\`.
+3. Đợi Android Studio đồng bộ Gradle (JDK 17, Gradle 8.9, compileSdk 35). Biểu tượng \`ic_launcher\` adaptive icon đã được cấu hình sẵn trong \`res/mipmap-anydpi-v26/\`.
+4. Xuất file APK: Chọn menu **Build -> Build Bundle(s) / APK(s) -> Build APK(s)**.
+5. File APK nằm tại: \`app/build/outputs/apk/debug/app-debug.apk\`.
 
 ## Cách đẩy mã nguồn lên GitHub và build APK tự động
 \`\`\`bash

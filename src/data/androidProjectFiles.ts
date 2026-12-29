@@ -70,6 +70,21 @@ const EXTRA_LAUNCHER_FILES: AndroidFileEntry[] = [
 `,
   },
   {
+    path: 'gradle/wrapper/gradle-wrapper.properties',
+    name: 'gradle-wrapper.properties',
+    folder: 'gradle/wrapper',
+    language: 'properties',
+    description: 'Cấu hình Gradle Wrapper 8.9 tương thích AGP 8.7.2 và Kotlin 2.0.21 khi mở trên Android Studio.',
+    content: `distributionBase=GRADLE_USER_HOME
+distributionPath=wrapper/dists
+distributionUrl=https\\://services.gradle.org/distributions/gradle-8.9-bin.zip
+networkTimeout=10000
+validateDistributionUrl=true
+zipStoreBase=GRADLE_USER_HOME
+zipStorePath=wrapper/dists
+`,
+  },
+  {
     path: '.gitignore',
     name: '.gitignore',
     folder: 'Gốc dự án',
@@ -212,7 +227,7 @@ public class TimetableStorage {
     }
 
     public String getAccentTheme() {
-        return prefs.getString(KEY_ACCENT_THEME, "${theme.accent === 'rose' ? 'cobalt' : theme.accent}");
+        return prefs.getString(KEY_ACCENT_THEME, "${theme.accent}");
     }
 
     public void setAccentTheme(String themeKey) {

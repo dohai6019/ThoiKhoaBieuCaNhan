@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.StudentTimetable.Cobalt" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/accent_cobalt</item>
+    </style>
+
+    <style name="Theme.StudentTimetable.Emerald" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/accent_emerald</item>
+    </style>
+
+    <style name="Theme.StudentTimetable.Violet" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/accent_violet</item>
+    </style>
+
+    <style name="Theme.StudentTimetable.Amber" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/accent_amber</item>
+    </style>
+
+    <style name="Theme.StudentTimetable.Rose" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/accent_rose</item>
+    </style>
+</resources>

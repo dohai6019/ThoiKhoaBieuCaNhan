@@ -142,7 +142,6 @@ dependencies {
 
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
-    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
 
     <application
@@ -638,9 +637,18 @@ public class AlarmHelper {
 
         Calendar trigger = Calendar.getInstance();
         int calendarDay = convertToCalendarDay(item.getDayOfWeek());
-        String[] parts = item.getStartTime().split(":");
-        int hour = parts.length > 0 ? Integer.parseInt(parts[0]) : 7;
-        int minute = parts.length > 1 ? Integer.parseInt(parts[1]) : 30;
+        int hour = 7;
+        int minute = 30;
+        try {
+            String[] parts = item.getStartTime().split(":");
+            if (parts.length > 0) hour = Integer.parseInt(parts[0].trim());
+            if (parts.length > 1) minute = Integer.parseInt(parts[1].trim());
+        } catch (NumberFormatException ignored) {
+            hour = 7;
+            minute = 30;
+        }
+        hour = Math.max(0, Math.min(23, hour));
+        minute = Math.max(0, Math.min(59, minute));
 
         trigger.set(Calendar.DAY_OF_WEEK, calendarDay);
         trigger.set(Calendar.HOUR_OF_DAY, hour);
@@ -1000,6 +1008,7 @@ class MainActivity : AppCompatActivity() {
             "emerald" -> R.style.Theme_StudentTimetable_Emerald
             "violet" -> R.style.Theme_StudentTimetable_Violet
             "amber" -> R.style.Theme_StudentTimetable_Amber
+            "rose" -> R.style.Theme_StudentTimetable_Rose
             else -> R.style.Theme_StudentTimetable_Cobalt
         }
         setTheme(themeRes)

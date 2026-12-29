@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent_cobalt">#2563EB</color>
+    <color name="accent_emerald">#059669</color>
+    <color name="accent_violet">#6D28D9</color>
+    <color name="accent_amber">#D97706</color>
+    <color name="accent_rose">#DC2626</color>
+    <color name="surface_light">#F8FAFC</color>
+    <color name="surface_dark">#0F172A</color>
+</resources>
