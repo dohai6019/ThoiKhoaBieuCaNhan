@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <rect width="1200" height="660" fill="#F8FAFC"/>
+  <!-- Top Bar -->
+  <rect width="1200" height="64" fill="#FFFFFF"/>
+  <line x1="0" y1="64" x2="1200" y2="64" stroke="#E2E8F0"/>
+  <text x="48" y="39" font-size="18" font-weight="800" fill="#0F172A">Lịch Học SV</text>
+  <text x="380" y="38" font-size="14" font-weight="500" fill="#64748B">Thời khóa biểu</text>
+  <text x="515" y="38" font-size="14" font-weight="500" fill="#64748B">Lịch thi</text>
+  <text x="605" y="38" font-size="14" font-weight="500" fill="#64748B">Mã nguồn Android</text>
+  <text x="765" y="38" font-size="14" font-weight="600" fill="#2563EB">Tác giả</text>
+  <rect x="765" y="61" width="52" height="3" fill="#2563EB"/>
+  <rect x="1012" y="14" width="140" height="36" rx="8" fill="#2563EB"/>
+  <text x="1082" y="37" text-anchor="middle" font-size="13" font-weight="600" fill="#FFFFFF">Tải Android ZIP</text>
+
+  <!-- Main Author Card -->
+  <rect x="48" y="102" width="1104" height="350" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="84" y="138" width="60" height="60" rx="14" fill="#1E3A8A"/>
+  <rect x="98" y="152" width="32" height="32" rx="4" fill="none" stroke="#FFFFFF" stroke-width="2.5"/>
+  <line x1="98" y1="163" x2="130" y2="163" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="104" y="169" width="7" height="5" fill="#60A5FA"/>
+  <rect x="115" y="169" width="7" height="5" fill="#60A5FA"/>
+
+  <text x="164" y="158" font-size="12" font-weight="600" fill="#64748B">Thông tin tác giả &amp; Đồ án</text>
+  <text x="164" y="190" font-size="28" font-weight="700" fill="#0F172A">Đỗ Ngọc Hải</text>
+
+  <line x1="84" y1="226" x2="588" y2="226" stroke="#F1F5F9"/>
+  <text x="84" y="256" font-size="14" fill="#64748B">Họ và tên</text>
+  <text x="588" y="256" text-anchor="end" font-size="14" font-weight="600" fill="#0F172A">Đỗ Ngọc Hải</text>
+  <line x1="84" y1="274" x2="588" y2="274" stroke="#F1F5F9"/>
+  <text x="84" y="304" font-size="14" fill="#64748B">Mã số sinh viên (MSSV)</text>
+  <text x="588" y="304" text-anchor="end" font-size="14" font-weight="600" fill="#0F172A" font-family="monospace">K235480106019</text>
+  <line x1="84" y1="322" x2="588" y2="322" stroke="#F1F5F9"/>
+  <text x="84" y="352" font-size="14" fill="#64748B">Lớp sinh hoạt</text>
+  <text x="588" y="352" text-anchor="end" font-size="14" font-weight="600" fill="#0F172A" font-family="monospace">K59KTP.K01</text>
+  <line x1="84" y1="370" x2="588" y2="370" stroke="#F1F5F9"/>
+  <text x="84" y="400" font-size="14" fill="#64748B">Học phần</text>
+  <text x="588" y="400" text-anchor="end" font-size="14" font-weight="600" fill="#0F172A">Phát triển ứng dụng trên thiết bị di động</text>
+
+  <!-- Right Accent Panel -->
+  <rect x="632" y="102" width="520" height="350" rx="16" fill="#1E3A8A"/>
+  <text x="684" y="218" font-size="13" font-weight="600" fill="#93C5FD">TỔNG QUAN KỸ THUẬT</text>
+  <text x="684" y="262" font-size="26" font-weight="700" fill="#FFFFFF">StudentTimetableApp</text>
+  <text x="684" y="298" font-size="14" fill="#DBEAFE">• Kotlin &amp; Java kết hợp trên Android Studio (SDK 35)</text>
+  <text x="684" y="328" font-size="14" fill="#DBEAFE">• AlarmManager &amp; NotificationChannel nhắc giờ học</text>
+  <text x="684" y="358" font-size="14" fill="#DBEAFE">• SharedPreferences + Gson lưu dữ liệu ngoại tuyến</text>
+  <text x="684" y="388" font-size="14" fill="#DBEAFE">• GitHub Actions tự động biên dịch file app-debug.apk</text>
+
+  <!-- Bottom 4 feature summary blocks -->
+  <rect x="48" y="484" width="258" height="124" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="72" y="524" font-size="14" font-weight="700" fill="#0F172A">Nền tảng Android</text>
+  <text x="72" y="550" font-size="12" fill="#64748B">API 24 – 35, Material Design 3,</text>
+  <text x="72" y="570" font-size="12" fill="#64748B">ViewBinding &amp; BottomNavigation.</text>
+
+  <rect x="330" y="484" width="258" height="124" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="354" y="524" font-size="14" font-weight="700" fill="#0F172A">Kotlin &amp; Java</text>
+  <text x="354" y="550" font-size="12" fill="#64748B">Fragment/Adapter bằng Kotlin;</text>
+  <text x="354" y="570" font-size="12" fill="#64748B">Model, Storage, Alarm bằng Java.</text>
+
+  <rect x="612" y="484" width="258" height="124" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="636" y="524" font-size="14" font-weight="700" fill="#0F172A">Lưu trữ &amp; Nhắc lịch</text>
+  <text x="636" y="550" font-size="12" fill="#64748B">Lưu ngoại tuyến bằng Gson;</text>
+  <text x="636" y="570" font-size="12" fill="#64748B">thông báo nhắc trước giờ vào lớp.</text>
+
+  <rect x="894" y="484" width="258" height="124" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="918" y="524" font-size="14" font-weight="700" fill="#0F172A">Tự động build APK</text>
+  <text x="918" y="550" font-size="12" fill="#64748B">Sẵn Gradle KTS và workflow</text>
+  <text x="918" y="570" font-size="12" fill="#64748B">GitHub Actions xuất file APK.</text>
+</svg>

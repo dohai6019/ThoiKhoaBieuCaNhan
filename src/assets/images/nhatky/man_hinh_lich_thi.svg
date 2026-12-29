@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <rect width="1200" height="700" fill="#F8FAFC"/>
+  <!-- Top Bar -->
+  <rect width="1200" height="64" fill="#FFFFFF"/>
+  <line x1="0" y1="64" x2="1200" y2="64" stroke="#E2E8F0"/>
+  <text x="48" y="39" font-size="18" font-weight="800" fill="#0F172A">Lịch Học SV</text>
+  <text x="380" y="38" font-size="14" font-weight="500" fill="#64748B">Thời khóa biểu</text>
+  <text x="515" y="38" font-size="14" font-weight="600" fill="#2563EB">Lịch thi</text>
+  <rect x="515" y="61" width="54" height="3" fill="#2563EB"/>
+  <text x="605" y="38" font-size="14" font-weight="500" fill="#64748B">Mã nguồn Android</text>
+  <text x="765" y="38" font-size="14" font-weight="500" fill="#64748B">Tác giả</text>
+  <rect x="1012" y="14" width="140" height="36" rx="8" fill="#2563EB"/>
+  <text x="1082" y="37" text-anchor="middle" font-size="13" font-weight="600" fill="#FFFFFF">Tải Android ZIP</text>
+
+  <!-- Heading -->
+  <text x="48" y="122" font-size="28" font-weight="700" fill="#0F172A">Lịch thi &amp; kiểm tra</text>
+  <text x="48" y="148" font-size="13" fill="#64748B">5 lịch sắp diễn ra · 0 đã hoàn thành</text>
+  <rect x="1016" y="102" width="136" height="42" rx="8" fill="#2563EB"/>
+  <text x="1084" y="128" text-anchor="middle" font-size="14" font-weight="600" fill="#FFFFFF">+ Thêm lịch thi</text>
+
+  <!-- Filters + Search -->
+  <rect x="48" y="178" width="470" height="44" rx="8" fill="#F1F5F9"/>
+  <rect x="52" y="182" width="76" height="36" rx="6" fill="#FFFFFF"/>
+  <text x="90" y="205" text-anchor="middle" font-size="12" font-weight="600" fill="#0F172A">Tất cả</text>
+  <text x="172" y="205" text-anchor="middle" font-size="12" font-weight="500" fill="#64748B">Kiểm tra</text>
+  <text x="256" y="205" text-anchor="middle" font-size="12" font-weight="500" fill="#64748B">Giữa kỳ</text>
+  <text x="336" y="205" text-anchor="middle" font-size="12" font-weight="500" fill="#64748B">Cuối kỳ</text>
+  <text x="440" y="205" text-anchor="middle" font-size="12" font-weight="500" fill="#64748B">Đã hoàn thành</text>
+
+  <rect x="864" y="180" width="288" height="40" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="888" y="205" font-size="13" fill="#94A3B8">Tìm môn thi, mã HP, phòng...</text>
+
+  <!-- Exam List Container -->
+  <rect x="48" y="246" width="1104" height="390" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+
+  <!-- Item 1 -->
+  <circle cx="84" cy="296" r="10" fill="none" stroke="#94A3B8" stroke-width="2"/>
+  <text x="110" y="292" font-size="15" font-weight="600" fill="#0F172A">Phát triển ứng dụng trên thiết bị di động</text>
+  <text x="110" y="314" font-size="12" fill="#64748B">Kiểm tra · IT4785 · 05/01/2027 · 08:00 · 45 phút · Phòng A2-304</text>
+  <text x="1116" y="302" text-anchor="end" font-size="13" font-weight="600" fill="#D97706">Còn 7 ngày</text>
+  <line x1="48" y1="340" x2="1152" y2="340" stroke="#F1F5F9"/>
+
+  <!-- Item 2 -->
+  <circle cx="84" cy="390" r="10" fill="none" stroke="#94A3B8" stroke-width="2"/>
+  <text x="110" y="386" font-size="15" font-weight="600" fill="#0F172A">Cơ sở dữ liệu nâng cao</text>
+  <text x="110" y="408" font-size="12" fill="#64748B">Giữa kỳ · IT3290 · 11/01/2027 · 13:30 · 60 phút · Phòng B1-205</text>
+  <text x="1116" y="396" text-anchor="end" font-size="13" font-weight="600" fill="#475569">Còn 13 ngày</text>
+  <line x1="48" y1="434" x2="1152" y2="434" stroke="#F1F5F9"/>
+
+  <!-- Item 3 -->
+  <circle cx="84" cy="484" r="10" fill="none" stroke="#94A3B8" stroke-width="2"/>
+  <text x="110" y="480" font-size="15" font-weight="600" fill="#0F172A">Kiến trúc và Thiết kế phần mềm</text>
+  <text x="110" y="502" font-size="12" fill="#64748B">Giữa kỳ · IT4080 · 14/01/2027 · 09:30 · 75 phút · Phòng C3-102</text>
+  <text x="1116" y="490" text-anchor="end" font-size="13" font-weight="600" fill="#475569">Còn 16 ngày</text>
+  <line x1="48" y1="528" x2="1152" y2="528" stroke="#F1F5F9"/>
+
+  <!-- Item 4 -->
+  <circle cx="84" cy="578" r="10" fill="none" stroke="#94A3B8" stroke-width="2"/>
+  <text x="110" y="574" font-size="15" font-weight="600" fill="#0F172A">Phát triển ứng dụng trên thiết bị di động</text>
+  <text x="110" y="596" font-size="12" fill="#64748B">Cuối kỳ · IT4785 · 28/01/2027 · 13:30 · 90 phút · Lab-D2 · Bảo vệ đồ án APK</text>
+  <text x="1116" y="584" text-anchor="end" font-size="13" font-weight="600" fill="#475569">Còn 30 ngày</text>
+</svg>

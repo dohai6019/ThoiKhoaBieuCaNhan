@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <rect width="1200" height="720" fill="#F8FAFC"/>
+  <!-- Top Bar -->
+  <rect width="1200" height="64" fill="#FFFFFF"/>
+  <line x1="0" y1="64" x2="1200" y2="64" stroke="#E2E8F0"/>
+  <text x="48" y="39" font-size="18" font-weight="800" fill="#0F172A">Lịch Học SV</text>
+  <text x="380" y="38" font-size="14" font-weight="500" fill="#64748B">Thời khóa biểu</text>
+  <text x="515" y="38" font-size="14" font-weight="500" fill="#64748B">Lịch thi</text>
+  <text x="605" y="38" font-size="14" font-weight="600" fill="#2563EB">Mã nguồn Android</text>
+  <rect x="605" y="61" width="124" height="3" fill="#2563EB"/>
+  <text x="765" y="38" font-size="14" font-weight="500" fill="#64748B">Tác giả</text>
+  <rect x="1012" y="14" width="140" height="36" rx="8" fill="#2563EB"/>
+  <text x="1082" y="37" text-anchor="middle" font-size="13" font-weight="600" fill="#FFFFFF">Tải Android ZIP</text>
+
+  <!-- Title -->
+  <text x="48" y="122" font-size="28" font-weight="700" fill="#0F172A">Mã nguồn Android Studio</text>
+  <text x="48" y="148" font-size="13" fill="#64748B">7 tệp Kotlin · 5 tệp Java · 18 tệp XML · Gradle KTS &amp; GitHub Actions</text>
+  <rect x="942" y="102" width="210" height="42" rx="8" fill="#2563EB"/>
+  <text x="1047" y="128" text-anchor="middle" font-size="14" font-weight="600" fill="#FFFFFF">Tải trọn bộ dự án (.ZIP)</text>
+
+  <!-- IDE Box -->
+  <rect x="48" y="180" width="1104" height="486" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <!-- Left File Tree -->
+  <rect x="49" y="181" width="320" height="484" fill="#F8FAFC"/>
+  <line x1="369" y1="180" x2="369" y2="666" stroke="#E2E8F0"/>
+  <text x="72" y="216" font-size="12" font-weight="700" fill="#64748B">studenttimetable (Kotlin)</text>
+  <rect x="64" y="228" width="288" height="34" rx="6" fill="#EFF6FF"/>
+  <text x="80" y="250" font-size="12" font-weight="600" fill="#1D4ED8" font-family="monospace">MainActivity.kt</text>
+  <text x="72" y="294" font-size="12" font-weight="700" fill="#64748B">model &amp; data (Java)</text>
+  <text x="80" y="324" font-size="12" fill="#334155" font-family="monospace">ScheduleItem.java</text>
+  <text x="80" y="352" font-size="12" fill="#334155" font-family="monospace">ExamItem.java</text>
+  <text x="80" y="380" font-size="12" fill="#334155" font-family="monospace">TimetableStorage.java</text>
+  <text x="80" y="408" font-size="12" fill="#334155" font-family="monospace">AlarmHelper.java</text>
+  <text x="80" y="436" font-size="12" fill="#334155" font-family="monospace">ExamAdapter.java</text>
+  <text x="72" y="478" font-size="12" font-weight="700" fill="#64748B">ui &amp; receiver (Kotlin)</text>
+  <text x="80" y="508" font-size="12" fill="#334155" font-family="monospace">ScheduleFragment.kt</text>
+  <text x="80" y="536" font-size="12" fill="#334155" font-family="monospace">ExamFragment.kt</text>
+  <text x="80" y="564" font-size="12" fill="#334155" font-family="monospace">SettingsFragment.kt</text>
+  <text x="80" y="592" font-size="12" fill="#334155" font-family="monospace">AuthorFragment.kt</text>
+  <text x="80" y="620" font-size="12" fill="#334155" font-family="monospace">ReminderReceiver.kt</text>
+
+  <!-- Right Code Header -->
+  <text x="394" y="214" font-size="12" font-weight="600" fill="#0F172A" font-family="monospace">app/src/main/java/com/dongochai/studenttimetable/MainActivity.kt</text>
+  <text x="394" y="234" font-size="12" fill="#64748B">Activity chính điều phối BottomNavigationView và áp dụng giao diện tùy chỉnh.</text>
+  <line x1="369" y1="252" x2="1152" y2="252" stroke="#E2E8F0"/>
+
+  <!-- Dark Code Pane -->
+  <rect x="370" y="253" width="781" height="412" fill="#0F172A"/>
+  <g font-family="monospace" font-size="13" fill="#E2E8F0">
+    <text x="394" y="290" fill="#93C5FD">package com.dongochai.studenttimetable</text>
+    <text x="394" y="324" fill="#C4B5FD">class MainActivity : AppCompatActivity() {</text>
+    <text x="418" y="352">private lateinit var binding: ActivityMainBinding</text>
+    <text x="418" y="378">private lateinit var storage: TimetableStorage</text>
+    <text x="418" y="412" fill="#6EE7B7">override fun onCreate(savedInstanceState: Bundle?) {</text>
+    <text x="442" y="438">storage = TimetableStorage(this)</text>
+    <text x="442" y="464">applySavedTheme()</text>
+    <text x="442" y="490">super.onCreate(savedInstanceState)</text>
+    <text x="442" y="516">binding = ActivityMainBinding.inflate(layoutInflater)</text>
+    <text x="442" y="542">setContentView(binding.root)</text>
+    <text x="442" y="568">requestNotificationPermissionIfNeeded()</text>
+    <text x="442" y="594" fill="#FCD34D">// Khởi tạo 4 màn hình: Lịch học, Lịch thi, Giao diện, Tác giả</text>
+    <text x="418" y="620" fill="#6EE7B7">}</text>
+    <text x="394" y="646" fill="#C4B5FD">}</text>
+  </g>
+</svg>

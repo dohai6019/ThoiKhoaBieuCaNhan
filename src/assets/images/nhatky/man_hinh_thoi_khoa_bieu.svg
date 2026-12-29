@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <rect width="1200" height="720" fill="#F8FAFC"/>
+  <!-- Top Bar -->
+  <rect width="1200" height="64" fill="#FFFFFF"/>
+  <line x1="0" y1="64" x2="1200" y2="64" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="48" y="39" font-size="18" font-weight="800" fill="#0F172A">Lịch Học SV</text>
+  <text x="380" y="38" font-size="14" font-weight="600" fill="#2563EB">Thời khóa biểu</text>
+  <rect x="380" y="61" width="98" height="3" fill="#2563EB"/>
+  <text x="515" y="38" font-size="14" font-weight="500" fill="#64748B">Lịch thi</text>
+  <text x="605" y="38" font-size="14" font-weight="500" fill="#64748B">Mã nguồn Android</text>
+  <text x="765" y="38" font-size="14" font-weight="500" fill="#64748B">Tác giả</text>
+  <rect x="1012" y="14" width="140" height="36" rx="8" fill="#2563EB"/>
+  <text x="1082" y="37" text-anchor="middle" font-size="13" font-weight="600" fill="#FFFFFF">Tải Android ZIP</text>
+
+  <!-- Heading Row -->
+  <text x="48" y="122" font-size="28" font-weight="700" fill="#0F172A">Thời khóa biểu sinh viên</text>
+  <text x="48" y="148" font-size="13" fill="#64748B">7 buổi học · 18 tín chỉ · 6 lịch đang bật nhắc nhở</text>
+  <rect x="1008" y="102" width="144" height="42" rx="8" fill="#2563EB"/>
+  <text x="1080" y="128" text-anchor="middle" font-size="14" font-weight="600" fill="#FFFFFF">+ Thêm lịch học</text>
+
+  <!-- Left Column: Day Selector -->
+  <rect x="48" y="180" width="728" height="60" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="56" y="188" width="84" height="44" rx="8" fill="#2563EB"/>
+  <text x="98" y="208" text-anchor="middle" font-size="13" font-weight="600" fill="#FFFFFF">T2</text>
+  <text x="98" y="224" text-anchor="middle" font-size="11" fill="#DBEAFE">2</text>
+  <text x="184" y="208" text-anchor="middle" font-size="13" font-weight="500" fill="#475569">T3</text>
+  <text x="184" y="224" text-anchor="middle" font-size="11" fill="#94A3B8">1</text>
+  <text x="272" y="208" text-anchor="middle" font-size="13" font-weight="500" fill="#475569">T4</text>
+  <text x="272" y="224" text-anchor="middle" font-size="11" fill="#94A3B8">2</text>
+  <text x="360" y="208" text-anchor="middle" font-size="13" font-weight="500" fill="#475569">T5</text>
+  <text x="360" y="224" text-anchor="middle" font-size="11" fill="#94A3B8">1</text>
+  <text x="448" y="208" text-anchor="middle" font-size="13" font-weight="500" fill="#475569">T6</text>
+  <text x="448" y="224" text-anchor="middle" font-size="11" fill="#94A3B8">1</text>
+  <text x="536" y="208" text-anchor="middle" font-size="13" font-weight="500" fill="#475569">T7</text>
+  <text x="536" y="224" text-anchor="middle" font-size="11" fill="#94A3B8">0</text>
+  <text x="624" y="208" text-anchor="middle" font-size="13" font-weight="500" fill="#475569">CN</text>
+  <text x="624" y="224" text-anchor="middle" font-size="11" fill="#94A3B8">0</text>
+  <text x="720" y="215" text-anchor="middle" font-size="12" font-weight="600" fill="#475569">Cả tuần</text>
+
+  <!-- Schedule Card Container -->
+  <rect x="48" y="260" width="728" height="390" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="49" y="261" width="726" height="40" fill="#F8FAFC"/>
+  <line x1="48" y1="301" x2="776" y2="301" stroke="#E2E8F0"/>
+  <text x="72" y="286" font-size="12" font-weight="600" fill="#475569">Thứ 2</text>
+  <text x="752" y="286" text-anchor="end" font-size="12" fill="#64748B">2 buổi học</text>
+
+  <!-- Row 1 -->
+  <text x="72" y="340" font-size="13" font-weight="600" fill="#334155" font-family="monospace">07:30</text>
+  <text x="72" y="360" font-size="13" fill="#94A3B8" font-family="monospace">10:00</text>
+  <rect x="150" y="329" width="10" height="10" rx="2" fill="#2563EB"/>
+  <text x="170" y="340" font-size="15" font-weight="600" fill="#0F172A">Phát triển ứng dụng trên thiết bị di động</text>
+  <text x="170" y="362" font-size="12" fill="#64748B">IT4785 · Phòng A2-304 · 3 tín chỉ · TS. Nguyễn Minh Tuấn</text>
+  <text x="170" y="382" font-size="12" fill="#64748B">Mang laptop cài sẵn Android Studio để thực hành Kotlin &amp; Java.</text>
+  <text x="742" y="352" text-anchor="end" font-size="12" font-weight="600" fill="#2563EB">Nhắc 15p</text>
+  <line x1="48" y1="406" x2="776" y2="406" stroke="#F1F5F9"/>
+
+  <!-- Row 2 -->
+  <text x="72" y="446" font-size="13" font-weight="600" fill="#334155" font-family="monospace">13:30</text>
+  <text x="72" y="466" font-size="13" fill="#94A3B8" font-family="monospace">16:00</text>
+  <rect x="150" y="435" width="10" height="10" rx="2" fill="#059669"/>
+  <text x="170" y="446" font-size="15" font-weight="600" fill="#0F172A">Cơ sở dữ liệu nâng cao</text>
+  <text x="170" y="468" font-size="12" fill="#64748B">IT3290 · Phòng B1-205 · 3 tín chỉ · ThS. Trần Thị Lan Anh</text>
+  <text x="170" y="488" font-size="12" fill="#64748B">Ôn tập indexing và tối ưu truy vấn SQL.</text>
+  <text x="742" y="458" text-anchor="end" font-size="12" font-weight="600" fill="#2563EB">Nhắc 15p</text>
+
+  <!-- Right Column: Upcoming Reminder -->
+  <rect x="808" y="180" width="344" height="186" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="832" y="212" font-size="14" font-weight="600" fill="#0F172A">Buổi học sắp tới</text>
+  <text x="832" y="246" font-size="16" font-weight="700" fill="#0F172A">Kiến trúc &amp; Thiết kế phần mềm</text>
+  <text x="832" y="268" font-size="12" fill="#64748B">Thứ 3 · 09:20 – 11:50 · Phòng C3-102</text>
+  <text x="832" y="294" font-size="13" font-weight="600" fill="#2563EB">Bắt đầu sau 2 giờ 15 phút</text>
+  <rect x="832" y="310" width="296" height="38" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="980" y="334" text-anchor="middle" font-size="13" font-weight="500" fill="#334155">Thử thông báo nhắc lịch</text>
+
+  <!-- Right Column: Theme Customizer -->
+  <rect x="808" y="388" width="344" height="262" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="832" y="420" font-size="14" font-weight="600" fill="#0F172A">Tùy chỉnh giao diện</text>
+  <text x="832" y="440" font-size="12" fill="#64748B">Đồng bộ khi xuất dự án Android Studio.</text>
+  <text x="832" y="468" font-size="12" font-weight="500" fill="#475569">Chế độ nền</text>
+  <rect x="832" y="478" width="296" height="38" rx="8" fill="#F1F5F9"/>
+  <rect x="836" y="482" width="142" height="30" rx="6" fill="#FFFFFF"/>
+  <text x="907" y="502" text-anchor="middle" font-size="12" font-weight="600" fill="#0F172A">Sáng</text>
+  <text x="1053" y="502" text-anchor="middle" font-size="12" font-weight="500" fill="#64748B">Tối</text>
+  <text x="832" y="544" font-size="12" font-weight="500" fill="#475569">Màu chủ đạo</text>
+  <circle cx="848" cy="568" r="14" fill="#2563EB" stroke="#0F172A" stroke-width="2"/>
+  <circle cx="890" cy="568" r="13" fill="#059669"/>
+  <circle cx="930" cy="568" r="13" fill="#6D28D9"/>
+  <circle cx="970" cy="568" r="13" fill="#D97706"/>
+  <circle cx="1010" cy="568" r="13" fill="#DC2626"/>
+  <text x="832" y="612" font-size="12" font-weight="500" fill="#475569">Nhắc mặc định: Trước 15 phút</text>
+</svg>
