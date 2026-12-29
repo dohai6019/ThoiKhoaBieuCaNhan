@@ -23,6 +23,8 @@ Xuất phát từ nhu cầu thực tế của sinh viên khi quản lý nhiều 
   <img src="src/assets/images/academic_desk_banner_1798556261236.jpg" alt="Góc học tập và lên ý tưởng ứng dụng Lịch Học SV" width="100%" />
 </p>
 <p align="center"><em>Hình 1. Khảo sát nhu cầu học tập và phác thảo định hướng ứng dụng trên Android.</em></p>
+Hình thành ý tưởng
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b335a5a9-0653-4c5e-9fb6-f11f93bc3506" />
 
 ---
 
@@ -37,6 +39,8 @@ Thiết kế biểu tượng ứng dụng tối giản theo phong cách Material
   <img src="src/assets/images/student_app_icon_1798556260703.jpg" alt="Biểu tượng ứng dụng Lịch Học SV" width="220" />
 </p>
 <p align="center"><em>Hình 2. Biểu tượng ứng dụng Lịch Học SV được thiết kế theo phong cách lịch tối giản.</em></p>
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4404f6bb-686e-44fe-9aed-0bc751b4fe13" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/567371f4-4a1e-46f6-9cf4-58b9e99c8698" />
 
 ---
 
@@ -52,6 +56,8 @@ Triển khai màn hình chính cho phép:
   <img src="src/assets/images/nhatky/man_hinh_thoi_khoa_bieu.svg" alt="Màn hình Thời khóa biểu sinh viên và tùy chỉnh giao diện" width="100%" />
 </p>
 <p align="center"><em>Hình 3. Giao diện Thời khóa biểu theo thứ kết hợp đếm ngược nhắc lịch và tùy chỉnh giao diện.</em></p>
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ad8d5210-ebcd-4d5d-83a5-4f7726b83c93" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e7aacbee-56d0-46e7-a1de-f932ccc66fc1" />
 
 ---
 
@@ -98,6 +104,7 @@ Thực hiện kiểm tra biên dịch TypeScript (`tsc --noEmit`) và đóng gó
   <img src="src/assets/images/nhatky/man_hinh_tac_gia.svg" alt="Màn hình Thông tin tác giả Đỗ Ngọc Hải" width="100%" />
 </p>
 <p align="center"><em>Hình 6. Trang Thông tin tác giả và tổng quan kỹ thuật dự án Lịch Học SV.</em></p>
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a68d5923-a8ad-48a8-9a80-1877cd25e8e6" />
 
 ---
 
